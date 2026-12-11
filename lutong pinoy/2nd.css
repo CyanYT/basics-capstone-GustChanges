@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fffaf3;
+    color: #333;
+}
+
+header {
+    background: #2e5939;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(
+        rgba(0,0,0,.5),
+        rgba(0,0,0,.5)
+    ), url("https://makeyourasia.com/images/discover-asia/1200x630_tagz/philippines/filipino-cuisine.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #f4a261;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.recipes {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.recipes h2 {
+    margin-bottom: 15px;
+    color: #301ca0;
+}
+
+.recipes > p {
+    margin-bottom: 20px;
+}
+
+#search {
+    width: 80%;
+    max-width: 450px;
+    padding: 13px;
+    margin-bottom: 30px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.recipe-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.recipe-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #00000015;
+    padding-bottom: 20px;
+    transition: .3s;
+}
+
+.recipe-card:hover {
+    transform: translateY(-5px);
+}
+
+.recipe-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.recipe-card h3 {
+    margin: 15px;
+}
+
+.recipe-card p {
+    margin: 10px;
+    color: #666;
+}
+
+button {
+    background: #2e5939;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #f4a261;
+}
+
+.surprise-btn {
+    background: #f4a261;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.surprise-btn:hover {
+    background: #0fc018;
+}
+
+.about {
+    background: #eaf2e6;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.about h2 {
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #2e5939;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .recipe-container {
+        grid-template-columns: 1fr;
+    }
+}
