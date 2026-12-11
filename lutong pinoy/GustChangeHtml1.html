@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie Kitchen | Recipes</title>
+    <link rel="stylesheet" href="test1css.css">
+</head>
+<body>
+
+    <header>
+           <h1>🍴 Foodie Kitchen</h1>
+    </header>
+
+    <div id="HeaderLinks">
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#recipes">Recipes</a>
+            <a href="#about">About</a>
+        </nav>
+    </div>
+
+    <section class="hero" id="home">
+        <h2>Discover Delicious Recipes</h2>
+        <p>Find your favorite meals and learn how to cook them!</p>
+        <a href="#recipes" class="btn">Explore Recipes</a>
+    </section>
+
+    <section class="recipes" id="recipes">
+        <h2>Our Popular Recipes</h2>
+        <p>Choose your favorite food or let us surprise you!</p>
+
+        <button class="surprise-btn" onclick="surpriseMe()">
+            🎲 Surprise Me!
+        </button>
+
+        <br><br>
+
+        <input type="text" id="search"
+        placeholder="Search for a recipe...">
+
+        <div class="recipe-container" id="recipeContainer">
+
+            <div class="recipe-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV2hgRLkm_zMhrQE24FfOCZJQO5cKHdh8nOOd07SEqQ3B_8nrruDyPMXA&s=10"
+                alt="Adobo">
+                <h3><b>Adobo</b></h3>
+                <p> <b>a popular Filipino dish and cooking method where meat, seafood, or vegetables are marinated and slowly simmered in vinegar, soy sauce or salt, garlic, bay leaves, and black peppercorns until tender</b></p>
+                <button onclick="showRecipe('pasta')">
+                    View Recipe
+                </button>
+            </div>
+
+            <div class="recipe-card">
+                <img src="https://cdn.apartmenttherapy.info/image/upload/f_jpg,q_auto:eco,c_fill,g_auto,w_1500,ar_1:1/k%2FPhoto%2FRecipes%2F2024-09-sinigang%2Fsinigang-362"
+                alt="Pork Sinigang">
+                <h3>Pork Sinigang</h3>
+                <p><b>a Filipino soup or stew characterized by its sour and savory taste. It is most often associated with tamarind, aka sampalok, although it can use other sour fruits and leaves as the souring agent such as unripe mangoes or rice vinegar. It is one of the more popular dishes in Filipino cuisine. This soup, like most Filipino dishes, is usually accompanied by rice.</b></p>
+                <button onclick="showRecipe('salad')">
+                    View Recipe
+                </button>
+            </div>
+
+            <div class="recipe-card">
+                <img src="https://www.tasteatlas.com/Images/Dishes/5eb9df1828d84079a850ebe462e28121.jpg?mw=1300"
+                alt="Lechon">
+                <h3>Lechon</h3>
+                <p><b>derived from a Spanish word for roasted suckling pig is one of the most popular dishes in the Philippines. usually stuffed with lemongrass, tamarind, garlic, onions, and chives, and is then roasted on a large bamboo spit over an open fire. served whole on a platter, at celebrations and festive events. people tend to eat every part of the pig, and the crispy, reddish-brown, crackling skin is especially beloved.</b></p>
+                <button onclick="showRecipe('pizza')">
+                    View Recipe
+                </button>
+            </div>
+
+            <div class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600"
+                alt="Homemade Pizza">
+                <h3>Homemade Pizza</h3>
+                <p>Cheesy pizza with delicious toppings.</p>
+                <button onclick="showRecipe('pizza')">
+                    View Recipe
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Foodie Kitchen</h2>
+        <p>
+            Foodie Kitchen helps everyone discover easy,
+            delicious, and affordable recipes to cook at home.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Foodie Kitchen | All Rights Reserved</p>
+    </footer>
+
+    <script src="test1js.js"></script>
+</body>
+</html>
