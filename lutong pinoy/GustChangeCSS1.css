@@ -21,7 +21,7 @@ header {
 }
 
 .header-h1 {
-    font-size: 25px;
+    font-size: 20px;
 }
 
 #HeaderLinks {
@@ -76,7 +76,7 @@ nav a:hover {
 
 .recipes {
     padding: 50px 8%;
-    text-align: center;
+    text-align: Left;
 }
 
 .recipes h2 {
