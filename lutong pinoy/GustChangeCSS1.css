@@ -1,13 +1,76 @@
-* {
+/* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: Arial, sans-serif;
+}*/
+
+/* body {
+    background: #fffaf3;
+    color: #333;
+}*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-    background: #fffaf3;
-    color: #333;
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 50% 20%, #246b43, transparent 45%),
+        linear-gradient(135deg, #031b13, #07512e, #02150f);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* Christmas snowflakes */
+body::before {
+    content: "❄     ❅       ❄      ❆      ❄";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    color: white;
+    font-size: 30px;
+    letter-spacing: 20px;
+    opacity: 0.8;
+    animation: snow 8s linear infinite;
+    pointer-events: none;
+}
+
+/* Golden glowing lights */
+body::after {
+    content: "✨";
+    position: fixed;
+    top: 15%;
+    left: 15%;
+    font-size: 35px;
+    animation: twinkle 2s infinite alternate;
+}
+
+@keyframes snow {
+    from {
+        transform: translateY(-20px);
+    }
+    to {
+        transform: translateY(100vh);
+    }
+}
+
+@keyframes twinkle {
+    from {
+        opacity: 0.3;
+        filter: drop-shadow(0 0 5px gold);
+    }
+    to {
+        opacity: 1;
+        filter: drop-shadow(0 0 20px gold);
+    }
 }
 
 header {
