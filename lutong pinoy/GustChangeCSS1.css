@@ -78,8 +78,8 @@ nav a:hover {
     padding: 50px 8%;
     text-align: Left;
     background: linear-gradient(
-        rgba(0,0,0,.5),
-        rgba(0,0,0,.5)
+        rgba(0,0,0,.75),
+        rgba(0,0,0,.75)
     ), url("https://makeyourasia.com/images/discover-asia/1200x630_tagz/philippines/filipino-cuisine.jpg");
     background-size: cover;
     background-position: center;
